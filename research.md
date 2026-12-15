@@ -1,4 +1,4 @@
----
+<img width="468" height="22" alt="image" src="https://github.com/user-attachments/assets/3d2bb96b-a143-44de-b2b6-5eceacbfb623" />---
 title: Research
 permalink: /research/
 layout: page
@@ -28,9 +28,11 @@ layout: page
 
 6. Challenges and Strategies for Viet Nam in Escaping the Middle-Income Trap (Under Review), with Duc-Thinh Bui, Minh-Chau Pham, and Anh Ngoc Nguyen. [Working Paper](https://depocenwp.org/modules/publications/watch.php?id=206)
 
-### Draft Coming Soon
+7. The Macroeconomics of Demographic Aging in Emerging Asia.
+8. Financing Long-Term Care in an Aging Europe: Family Support and Institutional Care, with [Tuong-Vy Phan](https://vytuongphan.github.io/).
+9. A Life-Cycle Model of Smoking: Evaluating Tax and Non-Tax Policies, with [Tuong-Vy Phan](https://vytuongphan.github.io/) and [Anh Ngoc Nguyen](https://sites.google.com/depocen.org/anhnguyen).
 
-1. Fiscal Implications of Aging and Informality in Emerging Asia, with [Wannaphong Durongkavero](https://sites.google.com/view/wannaphong-durongkaveroj/home) and [Adilah Abdul Ghapor](https://umexpert.um.edu.my/adilahghapor).
+### Draft Coming Soon
 
 2. Accounting for Productivity Growth in an Open Economy: Evidence from Vietnam.
 
@@ -42,19 +44,30 @@ layout: page
 
 6. Wariness and the Timing of Births, with [Van-Quy Nguyen](https://sites.google.com/view/vanquy93/).
 
-7. The Economic Life Cycle in Viet Nam, 1993–2024: Evidence from National Transfer Accounts, with Minh-Chau Pham.
+7. The Weak Link: Wariness, Uncertainty, and Fertility, with [Van-Quy Nguyen](https://sites.google.com/view/vanquy93/).
 
-8. What Drives Business Cycles in Vietnam? Evidence from an Estimated SOE DSGE Model, with [Van-Quy Nguyen](https://sites.google.com/view/vanquy93/), [Quang Huy Nguyen](https://mfe.neu.edu.vn/nguyenquanghuy/), and [Ha Thi Tran](https://mfe.neu.edu.vn/tranthiha/).
+8. The Economic Life Cycle in Viet Nam, 1993–2024: Evidence from National Transfer Accounts, with Minh-Chau Pham.
 
-9. Foreign Direct Investment, Risk Premium and the Business Cycle in Small Open Emerging Economies.
+9. What Drives Business Cycles in Vietnam? Evidence from an Estimated SOE DSGE Model, with [Van-Quy Nguyen](https://sites.google.com/view/vanquy93/), [Quang Huy Nguyen](https://mfe.neu.edu.vn/nguyenquanghuy/), and [Ha Thi Tran](https://mfe.neu.edu.vn/tranthiha/).
 
-10. Population Ageing and Poverty in a Life-cycle Model, with [Wannaphong Durongkavero](https://sites.google.com/view/wannaphong-durongkaveroj/home) 
+10. Foreign Direct Investment, Risk Premium and the Business Cycle in Small Open Emerging Economies.
+
+11. Population Ageing and Poverty in a Life-cycle Model, with [Wannaphong Durongkavero](https://sites.google.com/view/wannaphong-durongkaveroj/home) 
 
 ## Policy Briefs
 
 1. Viet Nam Quarterly Macroeconomic Report 2026Q3. [PDF](https://depocenwp.org/modules/reports/view.php?id=1)
 
 2. Vietnam's Annual Macroeconomic Review 2025. [PDF](https://depocenwp.org/modules/reports/view.php?id=2). [Data](https://data.mendeley.com/datasets/r9g78zx8vc/2)
+
+## Book Chapters
+
+1. (upcoming) Vietnam's case report \textit{for} Shaping Asia’s Future Prosperity with Quality Growth. ADBI.
+2. (upcoming) Fiscal Implications of Aging and Informality in Emerging Asia, with [Wannaphong Durongkavero](https://sites.google.com/view/wannaphong-durongkaveroj/home) and [Adilah Abdul Ghapor](https://umexpert.um.edu.my/adilahghapor). ISEAS Publishing - ISEAS Yusof Ishak Institute
+3. (upcoming) Platform Work, AI, and Social Protection: Rethinking Labour Policy for the Digital Economy in Southeast Asia, with Albert, J., Pham, M-C., Widyastuti, W., Mahmoud, M.
+
+
+
 
 ## Conferences
 
