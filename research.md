@@ -62,9 +62,9 @@ layout: page
 
 ## Book Chapters
 
-1. (upcoming) Vietnam's case report \textit{for} Shaping Asia’s Future Prosperity with Quality Growth, with Duc-Thinh Bui, Minh-Chau Pham, and Anh Ngoc Nguyen. ADBI Publications.
-2. (upcoming) Fiscal Implications of Aging and Informality in Emerging Asia, with [Wannaphong Durongkavero](https://sites.google.com/view/wannaphong-durongkaveroj/home) and [Adilah Abdul Ghapor](https://umexpert.um.edu.my/adilahghapor). ISEAS Publishing - ISEAS Yusof Ishak Institute
-3. (upcoming) Platform Work, AI, and Social Protection: Rethinking Labour Policy for the Digital Economy in Southeast Asia, with Albert, J., Pham, M-C., Widyastuti, W., Mahmoud, M.
+1. (upcoming) Vietnam's case report *in* **Shaping Asia’s Future Prosperity with Quality Growth**, with Duc-Thinh Bui, Minh-Chau Pham, and Anh Ngoc Nguyen. ADBI Publications.
+2. (upcoming) Fiscal Implications of Aging and Informality in Emerging Asia *in* **Comparative Labour Policy In Southeast Asia**, with [Wannaphong Durongkavero](https://sites.google.com/view/wannaphong-durongkaveroj/home) and [Adilah Abdul Ghapor](https://umexpert.um.edu.my/adilahghapor). ISEAS Publishing - ISEAS Yusof Ishak Institute.
+3. (upcoming) Platform Work, AI, and Social Protection: Rethinking Labour Policy for the Digital Economy in Southeast Asia *in* **Comparative Labour Policy In Southeast Asia**, with Albert, J., Pham, M-C., Widyastuti, W., Mahmoud, M. ISEAS Publishing - ISEAS Yusof Ishak Institute.
 
 
 
