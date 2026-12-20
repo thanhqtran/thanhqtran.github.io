@@ -151,6 +151,35 @@ Lecture notes, course pages and code for macroeconomics and computational econom
 - Òscar Jordà, local projections resources and code: <https://sites.google.com/site/oscarjorda/home/local-projections>
   + Jordà and Taylor (2024), *Local Projections* review: <https://www.frbsf.org/wp-content/uploads/wp2024-24.pdf>
 
+## Finance and Financial Macroeconomics
+
+### Macro-Finance
+
+- Brunnermeier, Merkel and Sannikov, *Lectures on Macro, Money, and Finance: A Heterogeneous-Agent Continuous-Time Approach* (lecture notes, June 2026): <https://initiative.princeton.edu/wp-content/uploads/2026/06/LectureNotes.pdf>
+  + Macro, Money & Finance online course (slides, videos, problem sets, numerical code): <https://markus.scholar.princeton.edu/MacroMoneyFinance>
+  + Brunnermeier and Sannikov, *Macro, Money and Finance: A Continuous-Time Approach* (Handbook of Macroeconomics chapter): <https://markus.scholar.princeton.edu/document/219>
+- Princeton Macro-Finance open course (Ernest Liu: theory; Atif Mian: empirics), all code on GitHub: <https://macrofinance.princeton.edu/lectures-table/>
+- Eric Sims (Notre Dame), Advanced Macro: Financial Frictions and QE (DSGE with financial frictions): <https://sites.nd.edu/esims/files/2023/05/slides_intro2021.pdf>
+- Thomas Philippon (NYU Stern), Macro-Finance PhD reading list: <https://w4.stern.nyu.edu/sternfin/PhD/PhilipponSyllabus.pdf>
+- Chris Edmond (NYU Stern PhD), asset market frictions syllabus: <https://pages.stern.nyu.edu/~cedmond/phd/phd_syllabus.pdf>
+- Lawrence Christiano, *Macroeconomic Models of Financial Frictions* (bank runs, Buera-Moll deleveraging, with MATLAB code): <https://faculty.wcas.northwestern.edu/lchrist/course/China_Chengdu_2018/syllabus.html>
+
+### Asset Pricing
+
+- John Cochrane, *Asset Pricing*: book page, free online class (videos on YouTube), lecture notes and problem sets: <https://www.johnhcochrane.com/asset-pricing>
+  + PhD Asset Pricing course (discount factor and GMM approach): <https://www.johnhcochrane.com/35904-asset-pricing>
+- QuantEcon asset pricing lectures (Python):
+  + Finite-state Markov asset pricing: <https://python.quantecon.org/markov_asset>
+  + The Lucas asset pricing model: <https://python-advanced.quantecon.org/lucas_model.html>
+  + Lucas model in JAX: <https://jax.quantecon.org/lucas_model.html>
+
+### Empirical and Financial Econometrics
+
+- Paul Söderlind (St. Gallen), *Lecture Notes in Econometrics for Finance*: <https://seaaann.github.io/file/collections/Basics/EcmtFinAll.pdf>
+  + PhD Empirical Asset Pricing course with code: <https://github.com/PaulSoderlind/EmpiricalFinancePhD>
+- Stefan Voigt (Copenhagen), Advanced Empirical Finance course: <https://aef-course.ku.dk/>
+- Scheuch, Voigt, Weiss and Frey, *Tidy Finance* with R and Python (beta, portfolio sorts, Fama-French factors, Fama-MacBeth, ML): <https://www.tidy-finance.org/>
+
 ## Open-Economy and International Macro
 
 - Martín Uribe and Stephanie Schmitt-Grohé (Columbia), *Open Economy Macroeconomics*: slides, MATLAB code and data for each chapter: <https://www.columbia.edu/~mu2166/book/>
