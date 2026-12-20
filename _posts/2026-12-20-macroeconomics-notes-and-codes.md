@@ -2,7 +2,7 @@
 layout: post
 title: Macroeconomics Lecture Notes and Codes
 published: true
-date: 2026-12-21
+date: 2026-12-20
 categories: [Resource]
 tags: [macroeconomics, computation, dynare, tips]
 ---
