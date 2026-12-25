@@ -19,6 +19,8 @@ Here are some quick links to reliable rankings of economics journals.
 
 ## Online Rankings
 
+[JournalRanks](https://journalranks.com/fields/economics/?n=50)
+
 [EconPhd](http://econphd.econwiki.com/journals/jmacro.htm)
 
 [Google Scholar](https://scholar.google.co.jp/citations?view_op=top_venues&hl=en&vq=bus_economics)
