@@ -27,9 +27,10 @@ Here are some quick links to reliable rankings of economics journals.
 
 [ABDC (Australia)](https://abdc.edu.au/abdc-journal-quality-list/)
 
-[JUFO (Finland)](https://jfp.csc.fi/jufoportal)
+[PJIP](https://www.pjip.org/subjects/economics)
 
-[SCOPUS](https://www.scopus.com/sourceid/28467#tabs=1)
+[OOIR](https://ooir.org/journals.php?field=Social+Sciences&category=Economics)
+
 
 ## The General Online Rankings
 
